@@ -47,6 +47,7 @@ I also set up a shared AI agent to investigate errors with my team. My favorite 
 <p>
   <img src="https://img.shields.io/badge/OpenAI-166F60?style=flat-square" alt="OpenAI" />
   <img src="https://img.shields.io/badge/Amazon%20Bedrock-5738A8?style=flat-square" alt="Amazon Bedrock" />
+  <img src="https://img.shields.io/badge/Langflow-1C1C1C?style=flat-square&logo=langflow&logoColor=white" alt="Langflow" />
   <img src="https://img.shields.io/badge/Claude%20Code-C96442?style=flat-square&logo=claude&logoColor=white" alt="Claude Code" />
   <img src="https://img.shields.io/badge/Codex-202932?style=flat-square" alt="Codex" />
 </p>
