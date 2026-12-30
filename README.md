@@ -19,14 +19,56 @@ I also set up a shared AI agent to investigate errors with my team. My favorite 
 
 ## Tech Stack
 
+**Frontend**
+
 <p>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=111111" alt="React" />
-  <img src="https://img.shields.io/badge/Svelte-FF3E00?style=flat-square&logo=svelte&logoColor=white" alt="Svelte" />
-  <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
+  <img src="https://img.shields.io/badge/SvelteKit-FF3E00?style=flat-square&logo=svelte&logoColor=white" alt="SvelteKit" />
+  <img src="https://img.shields.io/badge/MobX-FF9955?style=flat-square&logo=mobx&logoColor=111111" alt="MobX" />
+</p>
+
+**Backend & Data**
+
+<p>
+  <img src="https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" alt="NestJS" />
+  <img src="https://img.shields.io/badge/Express-151515?style=flat-square&logo=express&logoColor=white" alt="Express" />
+  <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" alt="Prisma" />
+  <br />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Redis-C6302B?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
+  <img src="https://img.shields.io/badge/BullMQ-A32835?style=flat-square" alt="BullMQ" />
+</p>
+
+**AI & Automation**
+
+<p>
+  <img src="https://img.shields.io/badge/OpenAI-166F60?style=flat-square" alt="OpenAI" />
+  <img src="https://img.shields.io/badge/Amazon%20Bedrock-5738A8?style=flat-square" alt="Amazon Bedrock" />
+  <img src="https://img.shields.io/badge/Claude%20Code-C96442?style=flat-square&logo=claude&logoColor=white" alt="Claude Code" />
+  <img src="https://img.shields.io/badge/Codex-202932?style=flat-square" alt="Codex" />
+</p>
+
+I design workflows where AI agents handle repetitive engineering tasks, with automated checks and human review built in.
+
+**Infrastructure & Delivery**
+
+<p>
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square" alt="AWS" />
+  <img src="https://img.shields.io/badge/Docker-1265C4?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/OpenTofu-FFDA18?style=flat-square&logo=opentofu&logoColor=111111" alt="OpenTofu" />
+  <img src="https://img.shields.io/badge/GitLab%20CI%2FCD-FC6D26?style=flat-square&logo=gitlab&logoColor=111111" alt="GitLab CI/CD" />
+</p>
+
+**Testing & Collaboration**
+
+<p>
   <img src="https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white" alt="Jest" />
-  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright" />
+  <img src="https://img.shields.io/badge/Playwright-287D32?style=flat-square" alt="Playwright" />
+  <img src="https://img.shields.io/badge/Yjs-4F46A5?style=flat-square" alt="Yjs" />
+  <img src="https://img.shields.io/badge/WebSocket-374151?style=flat-square" alt="WebSocket" />
 </p>
 
 ## Work I Care About
