@@ -75,6 +75,7 @@ I design workflows where AI agents handle repetitive engineering tasks, with aut
 
 ## Work I Care About
 
+- [SayType](https://github.com/hseunghwan/saytype) · I built a voice typing tool for Android, Windows, and Ubuntu that handles mid-sentence corrections like “Thursday, no, Friday.” Speech recognition runs on your own PC. If you switch fields while it’s processing, SayType keeps the result out of the wrong conversation.
 - [SubTube](https://subtube.cycle1223.com) · I wanted to catch up on a few YouTube channels without changing my subscriptions. I built a feed for just those channels. [How I track the first intentional play](https://github.com/hseunghwan/SubTube/pull/11) explains why previews don't count.
 - [Coordinator Board](https://github.com/hseunghwan/orca-coordinator-board) · I kept switching between coding sessions to see which ones needed me. I ported a Paseo plugin to Orca so I can answer questions and approve requests by project.
 - [darami](https://github.com/hseunghwan/darami) · An Android app that turns notes, links, and photos into a local Markdown wiki you can open in Obsidian.
